@@ -36,7 +36,7 @@ export const games: Game[] = [
   // Sports
   { id: 'basket-random', title: 'Basket Random', category: 'Sports', thumbnail: '', embedUrl: 'https://basket-random.github.io/' },
   { id: 'rocketgoal', title: 'Rocketgoal.io', category: 'Sports', thumbnail: '', embedUrl: 'https://rocketgoal.io/' },
-  { id: 'super-liquid-soccer', title: 'Super Liquid Soccer', category: 'Sports', thumbnail: '', embedUrl: 'https://superliquidsoccer.com/' },
+  { id: 'super-liquid-soccer', title: 'Super Liquid Soccer', category: 'Sports', thumbnail: '', embedUrl: 'https://superliquidsoccer.github.io/' },
   { id: '8-ball-pool', title: '8 Ball Pool', category: 'Sports', thumbnail: '', embedUrl: 'https://8ball.io/' },
 
   // IO Games
