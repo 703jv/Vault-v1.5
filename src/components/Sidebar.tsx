@@ -1,4 +1,4 @@
-import { Gamepad2, Swords, Puzzle, Trophy, Users, MonitorPlay, Box, MousePointerClick, Store, Target, Coins, User, Map, Library, Settings, LogIn, LogOut } from 'lucide-react';
+import { Gamepad2, Swords, Puzzle, Trophy, Users, MonitorPlay, Box, MousePointerClick, Store, Target, User, Map, Library, Settings, LogIn, LogOut, Car, Sparkles, Smile, ChefHat } from 'lucide-react';
 import { useLanguage } from '../context/LanguageContext';
 import { useGameContext } from '../context/GameContext';
 
@@ -24,17 +24,20 @@ const MAIN_VIEWS = [
 const CATEGORIES = [
   { nameKey: 'cat.all', icon: MonitorPlay, value: '' },
   { nameKey: 'cat.action', icon: Swords, value: 'Action' },
-  { nameKey: 'cat.sandbox', icon: Box, value: 'Sandbox' },
   { nameKey: 'cat.clicker', icon: MousePointerClick, value: 'Clicker' },
   { nameKey: 'cat.puzzle', icon: Puzzle, value: 'Puzzle' },
   { nameKey: 'cat.sports', icon: Trophy, value: 'Sports' },
   { nameKey: 'cat.io', icon: Users, value: 'IO Games' },
+  { nameKey: 'cat.racing', icon: Car, value: 'Racing' },
+  { nameKey: 'cat.asmr', icon: Sparkles, value: 'ASMR' },
+  { nameKey: 'cat.papas', icon: ChefHat, value: "Papa's" },
+  { nameKey: 'cat.fun', icon: Smile, value: 'Fun' },
   { nameKey: 'cat.classics', icon: Library, value: 'Classics' },
 ];
 
 export function Sidebar({ currentView, onSelectView, selectedCategory, onSelectCategory, onGoHome, onOpenAuthModal }: SidebarProps) {
   const { t } = useLanguage();
-  const { state, setAuthMode } = useGameContext();
+  const { state, logout } = useGameContext();
 
   return (
     <aside className="w-64 bg-[#1a1a1a] h-screen sticky top-0 flex flex-col border-r border-white/5">
@@ -132,7 +135,7 @@ export function Sidebar({ currentView, onSelectView, selectedCategory, onSelectC
       <div className="p-6 border-t border-white/5 space-y-4">
         {state.authMode !== 'none' && (
           <button
-            onClick={() => setAuthMode('none')}
+            onClick={() => logout()}
             className="w-full flex items-center gap-3 px-3 py-2.5 rounded-xl transition-all duration-200 text-red-400 hover:bg-red-500/10 hover:text-red-300 font-medium"
           >
             <LogOut className="w-5 h-5" />
