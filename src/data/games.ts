@@ -12,7 +12,7 @@ export const games: Game[] = [
   { id: 'venge-io', title: 'Venge.io', category: 'Action', thumbnail: '', embedUrl: 'https://venge.io/' },
   { id: 'ev-io', title: 'Ev.io', category: 'Action', thumbnail: '', embedUrl: 'https://ev.io/' },
   { id: 'geometry-dash', title: 'Geometry Dash', category: 'Action', thumbnail: '', embedUrl: 'https://geometrydash-free.github.io/' },
-  { id: 'bloxd', title: 'Bloxd.io', category: 'Sandbox', thumbnail: '', embedUrl: 'https://bloxd.io/' },
+  { id: 'bloxd', title: 'Bloxd.io', category: 'Sandbox', thumbnail: '', embedUrl: 'https://bloxdk12.com/' },
   { id: 'chicken-royale', title: 'Chicken Royale', category: 'Action', thumbnail: '', embedUrl: 'https://chickenroyale.io/' },
   { id: 'stickman-archers', title: 'Stickman Archers', category: 'Action', thumbnail: '', embedUrl: 'https://stickmanarchers.io/' },
   { id: 'ultrakill-port', title: 'Ultrakill (Fan Port)', category: 'Action', thumbnail: '', embedUrl: 'https://gabrielgamer.itch.io/ultrakill-web' },
