@@ -463,7 +463,7 @@ export function SettingsPage() {
 }
 
 export function ProfilePage() {
-  const { state, equipSkin, getMultiplier, updateProfile, claimDailyReward, enterSecretCode, setAuthMode } = useGameContext();
+  const { state, equipSkin, getMultiplier, updateProfile, claimDailyReward, enterSecretCode, setAuthMode, logout } = useGameContext();
   const { t } = useLanguage();
   const [isEditingProfile, setIsEditingProfile] = useState(false);
   const [editUsername, setEditUsername] = useState(state.username);
@@ -478,13 +478,23 @@ export function ProfilePage() {
     setIsEditingProfile(false);
   };
 
-  const handleImageUpload = (e: React.ChangeEvent<HTMLInputElement>) => {
+  const handleImageUpload = async (e: React.ChangeEvent<HTMLInputElement>) => {
     const file = e.target.files?.[0];
-    if (file) {
+    if (!file) return;
+    if (state.authMode === 'logged_in') {
+      try {
+        const { profileApi } = await import('../api/client');
+        const { profilePicUrl } = await profileApi.uploadPicture(file);
+        setEditPic(profilePicUrl);
+        updateProfile(editUsername, profilePicUrl, editBanner, editNameColor);
+      } catch {
+        const reader = new FileReader();
+        reader.onloadend = () => setEditPic(reader.result as string);
+        reader.readAsDataURL(file);
+      }
+    } else {
       const reader = new FileReader();
-      reader.onloadend = () => {
-        setEditPic(reader.result as string);
-      };
+      reader.onloadend = () => setEditPic(reader.result as string);
       reader.readAsDataURL(file);
     }
   };
@@ -650,7 +660,7 @@ export function ProfilePage() {
           ) : (
             <div className="flex gap-2">
               <button 
-                onClick={() => setAuthMode('none')}
+                onClick={() => logout()}
                 className="p-3 bg-red-500/10 hover:bg-red-500/20 text-red-400 rounded-xl transition-colors border border-red-500/20 flex items-center gap-2"
                 title="Log Out"
               >
