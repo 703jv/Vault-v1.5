@@ -20,8 +20,8 @@ export const games: Game[] = [
 
   // Clicker
   { id: 'neon-clicker', title: 'Sigma Clicker', category: 'Clicker', thumbnail: '', embedUrl: 'native:NeonClicker' },
-  { id: 'epstein-clicker', title: 'Epstein Clicker', category: 'Clicker', thumbnail: '', embedUrl: 'https://epstein-clicker.github.io/' },
-  { id: 'doge-miner', title: 'Doge Miner', category: 'Clicker', thumbnail: '', embedUrl: 'https://dogeminer2.com/' },
+  { id: 'epstein-clicker', title: 'Epstein Clicker', category: 'Clicker', thumbnail: '', embedUrl: 'https://epsteinclicker.com/' },
+  { id: 'doge-miner', title: 'Doge Miner', category: 'Clicker', thumbnail: '', embedUrl: 'https://realben9.github.io/dogeminer/' },
 
   // Puzzle
   { id: 'block-blast', title: 'Block Blast', category: 'Puzzle', thumbnail: '', embedUrl: 'https://blockblastonline.com/' },
