@@ -24,6 +24,7 @@ const MAIN_VIEWS = [
 const CATEGORIES = [
   { nameKey: 'cat.all', icon: MonitorPlay, value: '' },
   { nameKey: 'cat.action', icon: Swords, value: 'Action' },
+  { nameKey: 'cat.sandbox', icon: Box, value: 'Sandbox' },
   { nameKey: 'cat.clicker', icon: MousePointerClick, value: 'Clicker' },
   { nameKey: 'cat.puzzle', icon: Puzzle, value: 'Puzzle' },
   { nameKey: 'cat.sports', icon: Trophy, value: 'Sports' },
