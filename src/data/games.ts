@@ -21,7 +21,7 @@ export const games: Game[] = [
   // Clicker
   { id: 'neon-clicker', title: 'Sigma Clicker', category: 'Clicker', thumbnail: '', embedUrl: 'native:NeonClicker' },
   { id: 'epstein-clicker', title: 'Epstein Clicker', category: 'Clicker', thumbnail: '', embedUrl: 'https://epsteinclicker.com/' },
-  { id: 'doge-miner', title: 'Doge Miner', category: 'Clicker', thumbnail: '', embedUrl: 'https://realben9.github.io/dogeminer/' },
+  { id: 'doge-miner', title: 'Doge Miner 2', category: 'Clicker', thumbnail: '', embedUrl: 'https://realben9.github.io/dm2sc/play/' },
 
   // Puzzle
   { id: 'block-blast', title: 'Block Blast', category: 'Puzzle', thumbnail: '', embedUrl: 'https://blockblastonline.com/' },
@@ -56,12 +56,12 @@ export const games: Game[] = [
   { id: 'random-website', title: 'Random Website Button', category: 'Fun', thumbnail: '', embedUrl: 'https://theuselessweb.com/' },
 
   // Papa's Series
-  { id: 'papas-pizzeria', title: "Papa's Pizzeria", category: "Papa's", thumbnail: '', embedUrl: 'https://www.coolmathgames.com/0-papas-pizzeria' },
-  { id: 'papas-burgeria', title: "Papa's Burgeria", category: "Papa's", thumbnail: '', embedUrl: 'https://www.coolmathgames.com/0-papas-burgeria' },
-  { id: 'papas-cupcakeria', title: "Papa's Cupcakeria", category: "Papa's", thumbnail: '', embedUrl: 'https://www.coolmathgames.com/0-papas-cupcakeria' },
-  { id: 'papas-freezeria', title: "Papa's Freezeria", category: "Papa's", thumbnail: '', embedUrl: 'https://www.coolmathgames.com/0-papas-freezeria' },
-  { id: 'papas-scooperia', title: "Papa's Scooperia", category: "Papa's", thumbnail: '', embedUrl: 'https://www.coolmathgames.com/0-papas-scooperia' },
-  { id: 'papas-wingeria', title: "Papa's Wingeria", category: "Papa's", thumbnail: '', embedUrl: 'https://www.coolmathgames.com/0-papas-wingeria' },
+  { id: 'papas-pizzeria', title: "Papa's Pizzeria", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-pizzeria.html' },
+  { id: 'papas-burgeria', title: "Papa's Burgeria", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-burgeria.html' },
+  { id: 'papas-cupcakeria', title: "Papa's Cupcakeria", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-cupcakeria.html' },
+  { id: 'papas-freezeria', title: "Papa's Freezeria", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-freezeria.html' },
+  { id: 'papas-scooperia', title: "Papa's Scooperia", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-scooperia.html' },
+  { id: 'papas-wingeria', title: "Papa's Wingeria", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-wingeria.html' },
 
   // Classics
   { id: 'chess', title: 'Chess (2 Player)', category: 'Classics', thumbnail: '', embedUrl: 'native:ChessGame' },
