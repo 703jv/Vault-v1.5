@@ -56,12 +56,12 @@ export const games: Game[] = [
   { id: 'random-website', title: 'Random Website Button', category: 'Fun', thumbnail: '', embedUrl: 'https://theuselessweb.com/' },
 
   // Papa's Series
-  { id: 'papas-pizzeria', title: "Papa's Pizzeria", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-pizzeria.html' },
-  { id: 'papas-burgeria', title: "Papa's Burgeria", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-burgeria.html' },
-  { id: 'papas-cupcakeria', title: "Papa's Cupcakeria", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-cupcakeria.html' },
-  { id: 'papas-freezeria', title: "Papa's Freezeria", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-freezeria.html' },
-  { id: 'papas-scooperia', title: "Papa's Scooperia", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-scooperia.html' },
-  { id: 'papas-wingeria', title: "Papa's Wingeria", category: "Papa's", thumbnail: '', embedUrl: 'https://papasgamesfree.io/papas-wingeria.html' },
+  { id: 'papas-pizzeria', title: "Papa's Pizzeria", category: "Papa's", thumbnail: '', embedUrl: 'https://www.gameflare.com/embed/papa-s-pizzeria/' },
+  { id: 'papas-burgeria', title: "Papa's Burgeria", category: "Papa's", thumbnail: '', embedUrl: 'https://www.gameflare.com/embed/papas-burgeria/' },
+  { id: 'papas-cupcakeria', title: "Papa's Cupcakeria", category: "Papa's", thumbnail: '', embedUrl: 'https://www.gameflare.com/embed/papa-s-cupcakeria/' },
+  { id: 'papas-freezeria', title: "Papa's Freezeria", category: "Papa's", thumbnail: '', embedUrl: 'https://www.gameflare.com/embed/papa-s-freezeria/' },
+  { id: 'papas-scooperia', title: "Papa's Scooperia", category: "Papa's", thumbnail: '', embedUrl: 'https://www.gameflare.com/embed/papas-scooperia/' },
+  { id: 'papas-wingeria', title: "Papa's Wingeria", category: "Papa's", thumbnail: '', embedUrl: 'https://www.gameflare.com/embed/papas-wingeria/' },
 
   // Classics
   { id: 'chess', title: 'Chess (2 Player)', category: 'Classics', thumbnail: '', embedUrl: 'native:ChessGame' },
