@@ -17,6 +17,7 @@ export const games: Game[] = [
   { id: 'stickman-archers', title: 'Stickman Archers', category: 'Action', thumbnail: '', embedUrl: 'https://stickmanarchers.io/' },
   { id: 'ultrakill-port', title: 'Ultrakill (Fan Port)', category: 'Action', thumbnail: '', embedUrl: 'https://gabrielgamer.itch.io/ultrakill-web' },
   { id: 'bad-time-sim', title: 'Bad Time Simulator', category: 'Action', thumbnail: '', embedUrl: 'https://jcw87.github.io/c2-sans-fight/' },
+  { id: 'pokevoid', title: 'PokeVoid', category: 'Action', thumbnail: '', embedUrl: 'https://pokevoid.com/' },
 
   // Clicker
   { id: 'neon-clicker', title: 'Sigma Clicker', category: 'Clicker', thumbnail: '', embedUrl: 'native:NeonClicker' },
@@ -34,7 +35,10 @@ export const games: Game[] = [
   { id: 'stack-rush', title: 'Stack Rush', category: 'Puzzle', thumbnail: '', embedUrl: 'https://stack-rush.github.io/' },
 
   // Sports
-  { id: 'basket-random', title: 'Basket Random', category: 'Sports', thumbnail: '', embedUrl: 'https://basket-random.github.io/' },
+  { id: 'basket-random', title: 'Basket Random', category: 'Sports', thumbnail: '', embedUrl: 'https://files.twoplayergames.org/files/games/other/Basket_Random/index.html' },
+  { id: 'soccer-random', title: 'Soccer Random', category: 'Sports', thumbnail: '', embedUrl: 'https://files.twoplayergames.org/files/games/other/Soccer_Random/index.html' },
+  { id: 'volley-random', title: 'Volley Random', category: 'Sports', thumbnail: '', embedUrl: 'https://www.twoplayergames.org/game/volley-random' },
+  { id: 'boxing-random', title: 'Boxing Random', category: 'Sports', thumbnail: '', embedUrl: 'https://files.twoplayergames.org/files/games/other/Boxing_Random/index.html' },
   { id: 'rocketgoal', title: 'Rocketgoal.io', category: 'Sports', thumbnail: '', embedUrl: 'https://rocketgoal.io/' },
   { id: 'super-liquid-soccer', title: 'Super Liquid Soccer', category: 'Sports', thumbnail: '', embedUrl: 'https://superliquidsoccer.github.io/' },
   { id: '8-ball-pool', title: '8 Ball Pool', category: 'Sports', thumbnail: '', embedUrl: 'https://8ball.io/' },
