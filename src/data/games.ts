@@ -15,7 +15,6 @@ export const games: Game[] = [
   { id: 'bloxd', title: 'Bloxd.io', category: 'Sandbox', thumbnail: '', embedUrl: 'https://bloxdk12.com/' },
   { id: 'surviv-io', title: 'Surviv.io', category: 'Action', thumbnail: '', embedUrl: 'https://surviv.io/' },
   { id: 'stickman-archers', title: 'Stickman Archers', category: 'Action', thumbnail: '', embedUrl: 'https://stickmanarcher.github.io/' },
-  { id: 'krunker', title: 'Krunker.io', category: 'Action', thumbnail: '', embedUrl: 'https://krunker.io/' },
   { id: 'bad-time-sim', title: 'Bad Time Simulator', category: 'Action', thumbnail: '', embedUrl: 'https://jcw87.github.io/c2-sans-fight/' },
   { id: 'pokevoid', title: 'PokeVoid', category: 'Action', thumbnail: '', embedUrl: 'https://pokevoid.com/' },
 

@@ -16,10 +16,20 @@ export const ACHIEVEMENTS_DATA = [
   { id: 'monthly-legend', title: 'Monthly Legend', description: 'Reach a 30-day streak', reward: 3000, icon: Crown },
   { id: 'quarterly-king', title: 'Quarterly King', description: 'Reach a 90-day streak', reward: 10000, icon: Gem },
   { id: 'sports-fan', title: 'Sports Fan', description: 'Play 5 Sports games', reward: 400, icon: Trophy },
+  { id: 'sports-pro', title: 'Sports Pro', description: 'Play 15 Sports games', reward: 1200, icon: Trophy },
   { id: 'action-novice', title: 'Action Novice', description: 'Play 5 Action games', reward: 400, icon: Target },
   { id: 'action-expert', title: 'Action Expert', description: 'Play 25 Action games', reward: 1500, icon: Shield },
   { id: 'puzzle-novice', title: 'Puzzle Novice', description: 'Play 5 Puzzle games', reward: 400, icon: Puzzle },
   { id: 'puzzle-expert', title: 'Puzzle Expert', description: 'Play 25 Puzzle games', reward: 1500, icon: Medal },
+  { id: 'clicker-novice', title: 'Clicker Novice', description: 'Play 3 Clicker games', reward: 300, icon: Target },
+  { id: 'clicker-addict', title: 'Clicker Addict', description: 'Play 10 Clicker games', reward: 800, icon: Zap },
+  { id: 'io-novice', title: 'IO Novice', description: 'Play 5 IO Games', reward: 400, icon: Target },
+  { id: 'io-pro', title: 'IO Pro', description: 'Play 20 IO Games', reward: 1000, icon: Shield },
+  { id: 'chefs-apprentice', title: "Chef's Apprentice", description: "Play 2 Papa's games", reward: 300, icon: Medal },
+  { id: 'head-chef', title: 'Head Chef', description: "Play all 6 Papa's games", reward: 1200, icon: Crown },
+  { id: 'classics-fan', title: 'Classics Fan', description: 'Play 3 Classics games', reward: 350, icon: Medal },
+  { id: 'sandbox-explorer', title: 'Sandbox Explorer', description: 'Play a Sandbox game', reward: 200, icon: Star },
+  { id: 'asmr-addict', title: 'ASMR Addict', description: 'Play 2 ASMR games', reward: 300, icon: Sparkles },
   { id: 'wealthy', title: 'Wealthy', description: 'Accumulate 1,000 coins', reward: 500, icon: Coins },
   { id: 'rich', title: 'High Roller', description: 'Accumulate 5,000 coins', reward: 2000, icon: Coins },
   { id: 'millionaire', title: 'Millionaire', description: 'Accumulate 10,000 coins', reward: 5000, icon: Gem },
@@ -193,6 +203,10 @@ export function QuestsPage() {
     { id: 'daily-play-10', title: 'Marathon', description: 'Play 10 games today', target: 10, progress: state.gamesPlayedToday, reward: 200 },
     { id: 'daily-action-2', title: 'Action Hero', description: 'Play 2 Action games today', target: 2, progress: state.actionGamesPlayed, reward: 100 },
     { id: 'daily-puzzle-2', title: 'Puzzle Master', description: 'Play 2 Puzzle games today', target: 2, progress: state.puzzleGamesPlayed, reward: 100 },
+    { id: 'daily-sports-2', title: 'Athlete', description: 'Play 2 Sports games today', target: 2, progress: state.sportsGamesPlayed, reward: 100 },
+    { id: 'daily-clicker-1', title: 'Click Frenzy', description: 'Play 1 Clicker game today', target: 1, progress: state.clickerGamesPlayed, reward: 75 },
+    { id: 'daily-io-2', title: 'Online Warrior', description: 'Play 2 IO Games today', target: 2, progress: state.ioGamesPlayed, reward: 100 },
+    { id: 'daily-papas-1', title: "Papa's Helper", description: "Play a Papa's game today", target: 1, progress: state.papasGamesPlayed, reward: 75 },
   ];
 
   const weeklyQuests = [
@@ -200,6 +214,10 @@ export function QuestsPage() {
     { id: 'weekly-streak-5', title: 'Consistent Gamer', description: 'Reach a 5-day streak', target: 5, progress: state.streak, reward: 500 },
     { id: 'weekly-action-10', title: 'Action Fanatic', description: 'Play 10 Action games this week', target: 10, progress: state.actionGamesPlayed, reward: 800 },
     { id: 'weekly-puzzle-10', title: 'Big Brain', description: 'Play 10 Puzzle games this week', target: 10, progress: state.puzzleGamesPlayed, reward: 800 },
+    { id: 'weekly-sports-7', title: 'League MVP', description: 'Play 7 Sports games this week', target: 7, progress: state.sportsGamesPlayed, reward: 500 },
+    { id: 'weekly-clicker-5', title: 'Clicker Legend', description: 'Play 5 Clicker games this week', target: 5, progress: state.clickerGamesPlayed, reward: 350 },
+    { id: 'weekly-io-8', title: 'IO Dominator', description: 'Play 8 IO Games this week', target: 8, progress: state.ioGamesPlayed, reward: 600 },
+    { id: 'weekly-papas-3', title: "Papa's Regular", description: "Play 3 Papa's games this week", target: 3, progress: state.papasGamesPlayed, reward: 350 },
   ];
 
   const renderQuest = (quest: any, isWeekly = false) => {

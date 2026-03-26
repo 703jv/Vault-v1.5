@@ -12,6 +12,13 @@ export interface GameState {
   sportsGamesPlayed: number;
   actionGamesPlayed: number;
   puzzleGamesPlayed: number;
+  clickerGamesPlayed: number;
+  ioGamesPlayed: number;
+  classicsGamesPlayed: number;
+  papasGamesPlayed: number;
+  racingGamesPlayed: number;
+  sandboxGamesPlayed: number;
+  asmrGamesPlayed: number;
   weeklyGamesPlayed: number;
   lastWeekReset: string;
   inventory: string[];
@@ -70,6 +77,13 @@ const defaultState: GameState = {
   sportsGamesPlayed: 0,
   actionGamesPlayed: 0,
   puzzleGamesPlayed: 0,
+  clickerGamesPlayed: 0,
+  ioGamesPlayed: 0,
+  classicsGamesPlayed: 0,
+  papasGamesPlayed: 0,
+  racingGamesPlayed: 0,
+  sandboxGamesPlayed: 0,
+  asmrGamesPlayed: 0,
   weeklyGamesPlayed: 0,
   lastWeekReset: new Date().toDateString(),
   inventory: [],
@@ -138,6 +152,13 @@ function fillDefaults(merged: GameState): GameState {
   merged.claimedWeeklyQuests = merged.claimedWeeklyQuests || [];
   merged.claimedAchievements = merged.claimedAchievements || [];
   merged.puzzleGamesPlayed = merged.puzzleGamesPlayed || 0;
+  merged.clickerGamesPlayed = merged.clickerGamesPlayed || 0;
+  merged.ioGamesPlayed = merged.ioGamesPlayed || 0;
+  merged.classicsGamesPlayed = merged.classicsGamesPlayed || 0;
+  merged.papasGamesPlayed = merged.papasGamesPlayed || 0;
+  merged.racingGamesPlayed = merged.racingGamesPlayed || 0;
+  merged.sandboxGamesPlayed = merged.sandboxGamesPlayed || 0;
+  merged.asmrGamesPlayed = merged.asmrGamesPlayed || 0;
   merged.weeklyGamesPlayed = merged.weeklyGamesPlayed || 0;
   merged.xp = merged.xp || 0;
   merged.level = merged.level || 1;
@@ -288,10 +309,20 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
       if (newState.streak >= 30) unlock('monthly-legend');
       if (newState.streak >= 90) unlock('quarterly-king');
       if (newState.sportsGamesPlayed >= 5) unlock('sports-fan');
+      if (newState.sportsGamesPlayed >= 15) unlock('sports-pro');
       if (newState.actionGamesPlayed >= 5) unlock('action-novice');
       if (newState.actionGamesPlayed >= 25) unlock('action-expert');
       if (newState.puzzleGamesPlayed >= 5) unlock('puzzle-novice');
       if (newState.puzzleGamesPlayed >= 25) unlock('puzzle-expert');
+      if (newState.clickerGamesPlayed >= 3) unlock('clicker-novice');
+      if (newState.clickerGamesPlayed >= 10) unlock('clicker-addict');
+      if (newState.ioGamesPlayed >= 5) unlock('io-novice');
+      if (newState.ioGamesPlayed >= 20) unlock('io-pro');
+      if (newState.papasGamesPlayed >= 2) unlock('chefs-apprentice');
+      if (newState.papasGamesPlayed >= 6) unlock('head-chef');
+      if (newState.classicsGamesPlayed >= 3) unlock('classics-fan');
+      if (newState.sandboxGamesPlayed >= 1) unlock('sandbox-explorer');
+      if (newState.asmrGamesPlayed >= 2) unlock('asmr-addict');
       if (newState.coins >= 1000) unlock('wealthy');
       if (newState.coins >= 5000) unlock('rich');
       if (newState.coins >= 10000) unlock('millionaire');
@@ -301,7 +332,12 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
     });
   };
 
-  useEffect(() => { checkAchievements(); }, [state.totalGamesPlayed, state.streak, state.coins, state.inventory.length]);
+  useEffect(() => { checkAchievements(); }, [
+    state.totalGamesPlayed, state.streak, state.coins, state.inventory.length,
+    state.sportsGamesPlayed, state.actionGamesPlayed, state.puzzleGamesPlayed,
+    state.clickerGamesPlayed, state.ioGamesPlayed, state.classicsGamesPlayed,
+    state.papasGamesPlayed, state.sandboxGamesPlayed, state.asmrGamesPlayed,
+  ]);
 
   const buyItem = (id: string, cost: number, isConsumable = false) => {
     let success = false;
@@ -345,6 +381,13 @@ export function GameProvider({ children }: { children: React.ReactNode }) {
         sportsGamesPlayed: category === 'Sports' ? s.sportsGamesPlayed + 1 : s.sportsGamesPlayed,
         actionGamesPlayed: category === 'Action' ? (s.actionGamesPlayed || 0) + 1 : (s.actionGamesPlayed || 0),
         puzzleGamesPlayed: category === 'Puzzle' ? (s.puzzleGamesPlayed || 0) + 1 : (s.puzzleGamesPlayed || 0),
+        clickerGamesPlayed: category === 'Clicker' ? (s.clickerGamesPlayed || 0) + 1 : (s.clickerGamesPlayed || 0),
+        ioGamesPlayed: category === 'IO Games' ? (s.ioGamesPlayed || 0) + 1 : (s.ioGamesPlayed || 0),
+        classicsGamesPlayed: category === 'Classics' ? (s.classicsGamesPlayed || 0) + 1 : (s.classicsGamesPlayed || 0),
+        papasGamesPlayed: category === "Papa's" ? (s.papasGamesPlayed || 0) + 1 : (s.papasGamesPlayed || 0),
+        racingGamesPlayed: category === 'Racing' ? (s.racingGamesPlayed || 0) + 1 : (s.racingGamesPlayed || 0),
+        sandboxGamesPlayed: category === 'Sandbox' ? (s.sandboxGamesPlayed || 0) + 1 : (s.sandboxGamesPlayed || 0),
+        asmrGamesPlayed: category === 'ASMR' ? (s.asmrGamesPlayed || 0) + 1 : (s.asmrGamesPlayed || 0),
       };
     });
   };
