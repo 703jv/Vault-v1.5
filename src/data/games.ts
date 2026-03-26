@@ -13,9 +13,9 @@ export const games: Game[] = [
   { id: 'ev-io', title: 'Ev.io', category: 'Action', thumbnail: '', embedUrl: 'https://ev.io/' },
   { id: 'geometry-dash', title: 'Geometry Dash', category: 'Action', thumbnail: '', embedUrl: 'https://geometrydash-free.github.io/' },
   { id: 'bloxd', title: 'Bloxd.io', category: 'Sandbox', thumbnail: '', embedUrl: 'https://bloxdk12.com/' },
-  { id: 'chicken-royale', title: 'Chicken Royale', category: 'Action', thumbnail: '', embedUrl: 'https://chickenroyale.io/' },
-  { id: 'stickman-archers', title: 'Stickman Archers', category: 'Action', thumbnail: '', embedUrl: 'https://stickmanarchers.io/' },
-  { id: 'ultrakill-port', title: 'Ultrakill (Fan Port)', category: 'Action', thumbnail: '', embedUrl: 'https://gabrielgamer.itch.io/ultrakill-web' },
+  { id: 'surviv-io', title: 'Surviv.io', category: 'Action', thumbnail: '', embedUrl: 'https://surviv.io/' },
+  { id: 'stickman-archers', title: 'Stickman Archers', category: 'Action', thumbnail: '', embedUrl: 'https://stickmanarcher.github.io/' },
+  { id: 'krunker', title: 'Krunker.io', category: 'Action', thumbnail: '', embedUrl: 'https://krunker.io/' },
   { id: 'bad-time-sim', title: 'Bad Time Simulator', category: 'Action', thumbnail: '', embedUrl: 'https://jcw87.github.io/c2-sans-fight/' },
   { id: 'pokevoid', title: 'PokeVoid', category: 'Action', thumbnail: '', embedUrl: 'https://pokevoid.com/' },
 
@@ -53,8 +53,8 @@ export const games: Game[] = [
   { id: 'drift-boss', title: 'Drift Boss', category: 'Racing', thumbnail: '', embedUrl: 'https://driftboss.io/' },
 
   // ASMR
-  { id: 'knife-asmr', title: 'Knife Cutting ASMR', category: 'ASMR', thumbnail: '', embedUrl: 'https://www.crazygames.com/game/knife-hit' },
-  { id: 'spiral-roll', title: 'Spiral Roll ASMR', category: 'ASMR', thumbnail: '', embedUrl: 'https://www.crazygames.com/game/spiral-roll' },
+  { id: 'knife-asmr', title: 'Knife Cutting ASMR', category: 'ASMR', thumbnail: '', embedUrl: 'https://www.miniplay.com/embed/knife-hit' },
+  { id: 'spiral-roll', title: 'Spiral Roll ASMR', category: 'ASMR', thumbnail: '', embedUrl: 'https://spiralroll.github.io/' },
 
   // Fun
   { id: 'random-website', title: 'Random Website Button', category: 'Fun', thumbnail: '', embedUrl: 'https://theuselessweb.com/' },
